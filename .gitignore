@@ -1,0 +1,33 @@
+# segredos
+config/*
+!config/.env.example
+.env
+.env.*
+!.env.example
+*token*.json
+*credential*.json
+*.pem
+*.key
+# dados de cliente, teses, modelos e peças prontas: ficam no Drive, nunca aqui
+dados/
+teses/
+teses_*.json
+!teses_avisos.json
+modelos/
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.csv
+*.db
+*.jpg
+*.jpeg
+*.png
+PARECER*
+MINUTA*
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

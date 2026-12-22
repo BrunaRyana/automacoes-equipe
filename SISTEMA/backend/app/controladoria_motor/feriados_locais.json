@@ -1,0 +1,201 @@
+{
+ "_doc": "Feriados estaduais e por comarca usados pelo motor geral (feriados.py). Editavel pela controladoria sem deploy. Datas fixas no formato MM-DD. Chave UF ou \"UF:comarca\" (comarca normalizada sem acento, minuscula). Os calendarios por TRIBUNAL (TJMG, TRT3, TRF6) ficam em TRIBUNAIS e sao usados pela rotina de prazos do DJEN (controladoria_motor/prazos_tribunal.py).",
+ "UF": {
+  "SP": [
+   "07-09"
+  ]
+ },
+ "COMARCA": {
+  "SP:sao paulo": [
+   "01-25"
+  ]
+ },
+ "_doc_datas": "DATAS: feriado de um ano so (adiamento ou suspensao por ato do tribunal), chave UF ou \"UF:comarca\", data ISO AAAA-MM-DD -> descricao com a normativa que a sustenta.",
+ "DATAS": {},
+ "_doc_ferias": "FERIAS_EQUIPE: recesso/ferias coletivas da equipe {inicio, fim, descricao} (AAAA-MM-DD). As etapas internas que cairiam no periodo sao empurradas para depois da volta; o fatal nunca muda.",
+ "FERIAS_EQUIPE": [],
+ "_doc_tribunais": "TRIBUNAIS: calendario forense por tribunal, SO com fonte oficial conferida. 'lei_fixos' (MM-DD), 'lei_faixas' ([MM-DD, MM-DD, nome]) e 'lei_pascoa' (dias em relacao ao Domingo de Pascoa) valem TODO ano; 'anos' -> {AAAA: {fonte, datas: {AAAA-MM-DD: descricao}}} vale so naquele ano (ato anual do tribunal); 'comarcas' -> {comarca: {fonte, anos: {...}}}. Ano sem calendario carregado = so feriado nacional + suspensao 20/12-20/01, e o prazo sai com AVISO para conferir. Na duvida NAO cadastre: feriado falso empurra o vencimento para frente. Conferido em 25/11/2026.",
+ "TRIBUNAIS": {
+  "TJMG": {
+   "fonte": "Portaria Conjunta TJMG/CGJ 1.798/PR/2026, alterada pelas PCs 1.814, 1.828 e 1.860/2026 (www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf)",
+   "lei_fixos": {},
+   "lei_faixas": [],
+   "lei_pascoa": {},
+   "anos": {
+    "2026": {
+     "fonte": "PC TJMG 1.798/2026, art. 1; prazos tambem suspensos de 07 a 20/01/2026 (art. 4, par. unico)",
+     "datas": {
+      "2026-01-01": "Confraternizacao Universal (PC TJMG 1.798/2026, art. 1, I)",
+      "2026-01-02": "Feriado forense 1 a 6/01 (PC TJMG 1.798/2026, art. 1, II)",
+      "2026-01-03": "Feriado forense 1 a 6/01 (PC TJMG 1.798/2026, art. 1, II)",
+      "2026-01-04": "Feriado forense 1 a 6/01 (PC TJMG 1.798/2026, art. 1, II)",
+      "2026-01-05": "Feriado forense 1 a 6/01 (PC TJMG 1.798/2026, art. 1, II)",
+      "2026-01-06": "Feriado forense 1 a 6/01 (PC TJMG 1.798/2026, art. 1, II)",
+      "2026-02-16": "Carnaval segunda (PC TJMG 1.798/2026, art. 1, III)",
+      "2026-02-17": "Carnaval terca (PC TJMG 1.798/2026, art. 1, III)",
+      "2026-02-18": "Quarta-feira de Cinzas (PC TJMG 1.798/2026, art. 1, III)",
+      "2026-04-01": "Semana Santa (PC TJMG 1.798/2026, art. 1, IV)",
+      "2026-04-02": "Semana Santa (PC TJMG 1.798/2026, art. 1, IV)",
+      "2026-04-03": "Semana Santa (PC TJMG 1.798/2026, art. 1, IV)",
+      "2026-04-20": "Sem expediente forense (PC TJMG 1.798/2026, art. 1, par. unico)",
+      "2026-04-21": "Tiradentes e Data Magna de MG (PC TJMG 1.798/2026, art. 1, V)",
+      "2026-05-01": "Dia do Trabalho (PC TJMG 1.798/2026, art. 1, VI)",
+      "2026-09-07": "Independencia (PC TJMG 1.798/2026, art. 1, VII)",
+      "2026-10-12": "N. Sra. Aparecida (PC TJMG 1.798/2026, art. 1, VIII)",
+      "2026-10-30": "Dia do Funcionario Publico em MG (PC TJMG 1.798/2026, art. 1, IX)",
+      "2026-11-02": "Finados (PC TJMG 1.798/2026, art. 1, X)",
+      "2026-11-20": "Consciencia Negra (PC TJMG 1.798/2026, art. 1, XII)",
+      "2026-12-07": "Sem expediente forense (PC TJMG 1.798/2026, art. 1, par. unico)",
+      "2026-12-08": "Dia da Justica (PC TJMG 1.798/2026, art. 1, XIII)",
+      "2026-12-20": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-21": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-22": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-23": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-24": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-25": "Natal (PC TJMG 1.798/2026, art. 1, XV)",
+      "2026-12-26": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-27": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-28": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-29": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-30": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)",
+      "2026-12-31": "Feriado forense 20 a 31/12 (PC TJMG 1.798/2026, art. 1, XIV)"
+     }
+    }
+   },
+   "comarcas": {
+    "extrema": {
+     "fonte": "Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026 (24/09/2026)",
+     "anos": {
+      "2026": {
+       "datas": {
+        "2026-04-03": "Paixao de Cristo, Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-05-22": "Santa Rita, padroeira de Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-04": "Corpus Christi, Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-05": "Sem expediente: Corpus Christi e feriado municipal em Extrema (PC TJMG 1.798/2026, art. 3, par. 1)",
+        "2026-09-18": "Aniversario de Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)"
+       }
+      }
+     }
+    },
+    "pouso alegre": {
+     "fonte": "Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026 (24/09/2026)",
+     "anos": {
+      "2026": {
+       "datas": {
+        "2026-04-03": "Paixao de Cristo, Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-04": "Corpus Christi, Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-05": "Sem expediente: Corpus Christi e feriado municipal em Pouso Alegre (PC TJMG 1.798/2026, art. 3, par. 1)",
+        "2026-08-06": "Senhor Bom Jesus, padroeiro de Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-10-19": "Emancipacao de Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)"
+       }
+      }
+     }
+    }
+   }
+  },
+  "TRT3": {
+   "fonte": "Resolucao Administrativa TRT3 n. 109, de 12/08/2025 (calendario institucional 2026), DEJT 13/08/2025",
+   "lei_fixos": {},
+   "lei_faixas": [],
+   "lei_pascoa": {},
+   "anos": {
+    "2026": {
+     "fonte": "RA TRT3 109/2025, item I",
+     "datas": {
+      "2026-01-01": "Confraternizacao Universal (RA TRT3 109/2025)",
+      "2026-01-02": "Recesso 1 a 6/01 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-01-03": "Recesso 1 a 6/01 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-01-04": "Recesso 1 a 6/01 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-01-05": "Recesso 1 a 6/01 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-01-06": "Recesso 1 a 6/01 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-02-16": "Carnaval segunda (RA TRT3 109/2025; Lei 5.010/66, art. 62, III)",
+      "2026-02-17": "Carnaval terca (RA TRT3 109/2025; Lei 5.010/66, art. 62, III)",
+      "2026-02-18": "Quarta-feira de Cinzas: suspensao de expediente (RA TRT3 109/2025)",
+      "2026-04-01": "Semana Santa (RA TRT3 109/2025; Lei 5.010/66, art. 62, II)",
+      "2026-04-02": "Semana Santa (RA TRT3 109/2025; Lei 5.010/66, art. 62, II)",
+      "2026-04-03": "Semana Santa (RA TRT3 109/2025; Lei 5.010/66, art. 62, II)",
+      "2026-04-20": "Suspensao de expediente, vespera de Tiradentes (RA TRT3 109/2025)",
+      "2026-04-21": "Tiradentes (RA TRT3 109/2025)",
+      "2026-05-01": "Dia do Trabalhador (RA TRT3 109/2025)",
+      "2026-08-14": "Dia dos Cursos Juridicos, transferido de 11 para 14/08 (RA TRT3 109/2025)",
+      "2026-09-07": "Independencia (RA TRT3 109/2025)",
+      "2026-10-12": "N. Sra. Aparecida (RA TRT3 109/2025)",
+      "2026-10-30": "Dia do Servidor, transferido de 28 para 30/10 (RA TRT3 109/2025)",
+      "2026-11-02": "Finados (RA TRT3 109/2025)",
+      "2026-11-20": "Consciencia Negra (RA TRT3 109/2025)",
+      "2026-12-08": "Dia da Justica (RA TRT3 109/2025)",
+      "2026-12-20": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-21": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-22": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-23": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-24": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-25": "Natal (RA TRT3 109/2025)",
+      "2026-12-26": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-27": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-28": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-29": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-30": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)",
+      "2026-12-31": "Recesso 20 a 31/12 (RA TRT3 109/2025; Lei 5.010/66, art. 62, I)"
+     }
+    }
+   },
+   "comarcas": {
+    "extrema": {
+     "fonte": "RA TRT3 109/2025, item III (os orgaos observam os feriados locais pela norma municipal); datas da lei municipal conforme o Anexo Unico da PC TJMG 1.798/2026. O 05/06 depende de comunicacao previa a SGP e NAO entra (so aviso).",
+     "anos": {
+      "2026": {
+       "datas": {
+        "2026-04-03": "Paixao de Cristo, Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-05-22": "Santa Rita, padroeira de Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-04": "Corpus Christi, Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-09-18": "Aniversario de Extrema (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)"
+       }
+      }
+     }
+    },
+    "pouso alegre": {
+     "fonte": "RA TRT3 109/2025, item III (os orgaos observam os feriados locais pela norma municipal); datas da lei municipal conforme o Anexo Unico da PC TJMG 1.798/2026. O 05/06 depende de comunicacao previa a SGP e NAO entra (so aviso).",
+     "anos": {
+      "2026": {
+       "datas": {
+        "2026-04-03": "Paixao de Cristo, Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-06-04": "Corpus Christi, Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-08-06": "Senhor Bom Jesus, padroeiro de Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)",
+        "2026-10-19": "Emancipacao de Pouso Alegre (Anexo Unico da PC TJMG 1.798/2026, red. PC 1.860/2026)"
+       }
+      }
+     }
+    }
+   }
+  },
+  "TRF6": {
+   "fonte": "Lei 5.010/1966, art. 62 (redacao da Lei 6.741/1979), planalto.gov.br/ccivil_03/leis/l5010.htm. A portaria anual do TRF6 (pontos facultativos, feriados municipais das subsecoes) NAO foi conferida.",
+   "lei_fixos": {
+    "08-11": "Dia dos Cursos Juridicos (Lei 5.010/66, art. 62, IV)",
+    "11-01": "Todos os Santos (Lei 5.010/66, art. 62, IV)",
+    "11-02": "Finados (Lei 5.010/66, art. 62, IV)",
+    "12-08": "Dia da Justica (Lei 5.010/66, art. 62, IV)"
+   },
+   "lei_faixas": [
+    [
+     "12-20",
+     "12-31",
+     "Recesso (Lei 5.010/66, art. 62, I)"
+    ],
+    [
+     "01-01",
+     "01-06",
+     "Recesso (Lei 5.010/66, art. 62, I)"
+    ]
+   ],
+   "lei_pascoa": {
+    "-48": "Carnaval segunda (Lei 5.010/66, art. 62, III)",
+    "-47": "Carnaval terca (Lei 5.010/66, art. 62, III)",
+    "-4": "Quarta-feira Santa (Lei 5.010/66, art. 62, II)",
+    "-3": "Quinta-feira Santa (Lei 5.010/66, art. 62, II)"
+   },
+   "anos": {},
+   "comarcas": {}
+  }
+ }
+}

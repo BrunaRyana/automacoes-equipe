@@ -1,0 +1,7 @@
+# Python 3.10 ou mais novo
+requests>=2.31
+python-dotenv>=1.0
+# peças: Word no timbrado, leitura de PDF e recorte de imagem dos documentos
+python-docx>=1.1
+pypdf>=4.0
+pymupdf>=1.24

@@ -1,0 +1,213 @@
+{
+ "_doc": "AGENTES JURIDICOS DA RAYANA ADVOCACIA - lista FECHADA de pecas por area (contrato, itens a e b). Para trocar a composicao (o contrato permite ajustar no briefing mantendo a quantidade): edite so este arquivo, mantendo 5 pecas por area. 'id' da peca e da variante nao deve mudar depois que houver peca gerada (vira o nome do job). 'modelos' = arquivos .docx da Dra. Bruna em juridico/modelos/pecas/ usados como PONTO DE PARTIDA (nunca como texto a copiar); 'palavras' ajudam o sistema a escolher o modelo certo quando ha mais de um. 'estrutura' = modelo de outra peca usado so pela estrutura, quando a Dra. ainda nao tem modelo proprio. 'checklist' aponta para checklists_documentos.json. Depois de editar: python -m app.juridico.agentes --conferir (valida) e --documentar (atualiza docs/prompts).",
+ "versao": "1.0 - 25/11/2026",
+ "padrao_contratual": "Papel timbrado Rayana Advocacia, Verdana 12, espacamento 1,5",
+ "pecas_por_area": 5,
+ "areas": {
+  "previdenciario": {
+   "nome": "Previdenciário",
+   "agente": "Agente Previdenciário",
+   "prompt": "agentes/previdenciario.md",
+   "tribunais_jurisprudencia": ["trf6", "stj"],
+   "pecas": [
+    {
+     "id": "PREV_INICIAL",
+     "nome": "Petição inicial",
+     "variantes": [
+      {"id": "bpc_loas", "nome": "BPC/LOAS (pessoa com deficiência ou pessoa idosa)", "checklist": "bpc_loas",
+       "modelos": [{"arquivo": "PREV02_Inicial_BPC_LOAS_Deficiencia_ou_Idoso.docx"}]},
+      {"id": "aux_incapacidade", "nome": "Auxílio por incapacidade temporária", "checklist": "incapacidade",
+       "modelos": [{"arquivo": "PREV01_Inicial_Auxilio_Incapacidade_e_Aposentadoria_por_Incapacidade.docx"}]},
+      {"id": "apos_incapacidade", "nome": "Aposentadoria por incapacidade permanente", "checklist": "incapacidade",
+       "modelos": [{"arquivo": "PREV01_Inicial_Auxilio_Incapacidade_e_Aposentadoria_por_Incapacidade.docx"}],
+       "instrucoes": ["Pedido principal de aposentadoria por incapacidade permanente (art. 42 da Lei nº 8.213/1991), com pedido sucessivo de auxílio por incapacidade temporária (art. 59) se a perícia apontar incapacidade apenas temporária.",
+                      "Desenvolver as condições pessoais e sociais (idade, escolaridade, experiência profissional) para afastar a reabilitação; pedir o acréscimo de 25% (art. 45) só se houver prova de necessidade de assistência permanente."]},
+      {"id": "rural_idade", "nome": "Aposentadoria rural por idade", "checklist": "rural",
+       "modelos": [], "estrutura": "PREV01_Inicial_Auxilio_Incapacidade_e_Aposentadoria_por_Incapacidade.docx",
+       "instrucoes": ["Ainda não há modelo próprio da Dra. Bruna: usar a estrutura da inicial previdenciária do escritório (gratuidade, competência/interesse de agir, fatos, direito, tutela, provas, pedidos, valor da causa).",
+                      "Requisitos (art. 48, §§ 1º e 2º, e art. 143 da Lei nº 8.213/1991): idade (60 anos homem, 55 anos mulher) e atividade rural em número de meses igual à carência, no período imediatamente anterior ao requerimento ou ao implemento da idade.",
+                      "Narrar a vida rural com riqueza de detalhes: onde, com quem, o que plantava ou criava, regime de economia familiar, desde quando, documentos de cada período (DOC).",
+                      "Início de prova material contemporânea + prova testemunhal (prova exclusivamente testemunhal não basta: Súmula 149 do STJ). Arrolar testemunhas e pedir audiência de instrução.",
+                      "Vínculos urbanos curtos no CNIS: explicar e enquadrar; não antecipar teses do INSS que ele ainda não levantou."]},
+      {"id": "averbacao_rural", "nome": "Averbação de tempo rural", "checklist": "rural",
+       "modelos": [], "estrutura": "PREV01_Inicial_Auxilio_Incapacidade_e_Aposentadoria_por_Incapacidade.docx",
+       "instrucoes": ["Ainda não há modelo próprio da Dra. Bruna: usar a estrutura da inicial previdenciária do escritório.",
+                      "Pedido declaratório de reconhecimento e averbação do período rural (indicar datas de início e fim) para fins de tempo de contribuição/aposentadoria, com base no art. 55, §§ 2º e 3º, da Lei nº 8.213/1991; se houver benefício a conceder com o tempo averbado, cumular o pedido.",
+                      "Período por período: documento de início de prova material de cada fase (DOC) e testemunhas que confirmem o trabalho.",
+                      "Período rural a partir de 11/1991 sem contribuição não conta para tempo de contribuição: conferir e tratar no pedido [CONFERIR]."]}
+     ]
+    },
+    {
+     "id": "PREV_REPLICA",
+     "nome": "Réplica",
+     "checklist": "fase_processual",
+     "modelos": [], "estrutura": "CIV10_Replica_Impugnacao_a_Contestacao.docx",
+     "instrucoes": ["Ainda não há réplica previdenciária própria: usar a estrutura da réplica cível do escritório (preliminares arguidas, mérito ponto a ponto, documentos juntados com a defesa, requerimentos).",
+                    "No JEF, a manifestação sobre a contestação do INSS segue o prazo do despacho; responder às preliminares (falta de interesse de agir, prescrição quinquenal já arguida pelo INSS, renúncia ao excedente) e a cada ponto da defesa com documento (DOC/ID).",
+                    "Se a defesa se apoiou na perícia administrativa, confrontar com os relatórios dos médicos assistentes, como faz o modelo de impugnação ao laudo do escritório."],
+     "apoio": ["PREV05_Impugnacao_ao_Laudo_Pericial_Previdenciario.docx"]
+    },
+    {
+     "id": "PREV_QUESITOS",
+     "nome": "Quesitos de perícia",
+     "checklist": "fase_processual",
+     "variantes": [
+      {"id": "medica", "nome": "Perícia médica (com indicação de assistente técnico)",
+       "modelos": [{"arquivo": "PREV04_Quesitos_e_Assistente_Tecnico_Pericia_Medica.docx"}]},
+      {"id": "socioeconomica", "nome": "Estudo socioeconômico (BPC/LOAS)",
+       "modelos": [{"arquivo": "PREV02_Inicial_BPC_LOAS_Deficiencia_ou_Idoso.docx"}],
+       "instrucoes": ["Usar como base os quesitos do estudo socioeconômico que estão na inicial de BPC/LOAS do escritório, adaptados ao grupo familiar do caso."]}
+     ]
+    },
+    {
+     "id": "PREV_CRPS",
+     "nome": "Recurso ao CRPS",
+     "checklist": "administrativo_crps",
+     "modelos": [], "estrutura": "PREV07_Recurso_Inominado_JEF.docx",
+     "instrucoes": ["Recurso administrativo (recurso ordinário) contra decisão do INSS, dirigido à Junta de Recursos do Conselho de Recursos da Previdência Social e protocolado pelo Meu INSS; prazo de 30 dias da ciência da decisão [CONFERIR prazo e regra vigentes no Decreto nº 3.048/1999 e no Regimento Interno do CRPS].",
+                    "Endereçamento: ILUSTRÍSSIMOS(AS) SENHORES(AS) CONSELHEIROS(AS) DA [___]ª JUNTA DE RECURSOS DO CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL – CRPS. Indicar NB, espécie, DER e data da ciência.",
+                    "Estrutura: tempestividade, síntese da decisão recorrida, razões (ponto a ponto, com documento de cada fato), pedido de reforma e, se cabível, de diligência ou nova perícia, com juntada de documentos novos.",
+                    "Linguagem técnica e direta, sem pedidos judiciais (gratuidade, honorários, valor da causa não se aplicam)."]
+    },
+    {
+     "id": "PREV_RECURSO",
+     "nome": "Apelação / contrarrazões",
+     "checklist": "fase_processual",
+     "variantes": [
+      {"id": "apelacao", "nome": "Apelação (TRF da 6ª Região; TJMG se acidentário)",
+       "modelos": [{"arquivo": "CIV15_Apelacao_Civel.docx"}], "apoio": ["PREV07_Recurso_Inominado_JEF.docx"],
+       "instrucoes": ["Interposição no juízo de origem + razões dirigidas ao EGRÉGIO TRIBUNAL REGIONAL FEDERAL DA 6ª REGIÃO (ou ao TJMG, se a causa for acidentária, de competência estadual). Prazo: 15 dias úteis para a parte; conferir prazo em dobro quando o recorrente for o INSS."]},
+      {"id": "contrarrazoes_apelacao", "nome": "Contrarrazões de apelação",
+       "modelos": [{"arquivo": "CIV15_Apelacao_Civel.docx"}],
+       "instrucoes": ["Sem modelo próprio de contrarrazões: usar a estrutura da apelação do escritório invertida (petição de juntada + contrarrazões; preliminares de não conhecimento, se houver; manutenção da sentença ponto a ponto; pedido de não provimento e honorários recursais)."]},
+      {"id": "recurso_inominado", "nome": "Recurso inominado (Turma Recursal do JEF)",
+       "modelos": [{"arquivo": "PREV07_Recurso_Inominado_JEF.docx"}]},
+      {"id": "contrarrazoes_recurso_inominado", "nome": "Contrarrazões ao recurso inominado",
+       "modelos": [{"arquivo": "PREV07_Recurso_Inominado_JEF.docx"}],
+       "instrucoes": ["Mesma estrutura do recurso inominado do escritório, invertida: manutenção da sentença, ponto a ponto; prazo de 10 dias."]}
+     ]
+    }
+   ]
+  },
+  "trabalhista": {
+   "nome": "Trabalhista",
+   "agente": "Agente Trabalhista",
+   "prompt": "agentes/trabalhista.md",
+   "tribunais_jurisprudencia": ["tst", "trt3"],
+   "pecas": [
+    {
+     "id": "TRAB_RECLAMACAO",
+     "nome": "Reclamação trabalhista",
+     "variantes": [
+      {"id": "verbas", "nome": "Verbas rescisórias, horas extras e adicionais", "checklist": "reclamacao_verbas",
+       "modelos": [{"arquivo": "TRAB01_Reclamacao_Trabalhista_Completa_Verbas_Horas_Extras_Adicionais.docx"}]},
+      {"id": "rescisao_indireta", "nome": "Rescisão indireta", "checklist": "reclamacao_rescisao_indireta",
+       "modelos": [{"arquivo": "TRAB02_Reclamacao_Rescisao_Indireta.docx"}]},
+      {"id": "doenca_ocupacional", "nome": "Doença ocupacional / acidente de trabalho", "checklist": "reclamacao_doenca_acidente",
+       "modelos": [{"arquivo": "TRAB03_Reclamacao_Doenca_Ocupacional_Acidente_de_Trabalho.docx"}]}
+     ]
+    },
+    {
+     "id": "TRAB_CONTESTACAO",
+     "nome": "Contestação",
+     "checklist": "defesa_empresa",
+     "modelos": [{"arquivo": "TRAB09_Contestacao_Trabalhista_Defesa_Empresa.docx"}]
+    },
+    {
+     "id": "TRAB_REPLICA",
+     "nome": "Réplica (impugnação à contestação)",
+     "checklist": "fase_processual",
+     "modelos": [{"arquivo": "TRAB04_Impugnacao_a_Contestacao_Replica.docx"}]
+    },
+    {
+     "id": "TRAB_RO",
+     "nome": "Recurso ordinário",
+     "checklist": "fase_processual",
+     "modelos": [{"arquivo": "TRAB10_Recurso_Ordinario.docx"}]
+    },
+    {
+     "id": "TRAB_CONTRARRAZOES",
+     "nome": "Contrarrazões ao recurso ordinário",
+     "checklist": "fase_processual",
+     "modelos": [{"arquivo": "TRAB10_Recurso_Ordinario.docx"}],
+     "instrucoes": ["Sem modelo próprio de contrarrazões: usar a estrutura do recurso ordinário do escritório invertida (petição de juntada ao juízo de origem + CONTRARRAZÕES AO RECURSO ORDINÁRIO dirigidas ao TRT da 3ª Região; pressupostos/preliminares de não conhecimento, se houver; manutenção da sentença ponto a ponto; pedido de não provimento). Prazo: 8 dias úteis (art. 900 da CLT)."]
+    }
+   ]
+  },
+  "civel": {
+   "nome": "Cível",
+   "agente": "Agente Cível",
+   "prompt": "agentes/civel.md",
+   "tribunais_jurisprudencia": ["tjmg", "stj"],
+   "materias": [
+    {"id": "familia_sucessoes", "nome": "Família e sucessões", "checklist": "familia_sucessoes"},
+    {"id": "contratos", "nome": "Contratos", "checklist": "contratos"},
+    {"id": "consumidor", "nome": "Consumidor", "checklist": "consumidor"},
+    {"id": "posse", "nome": "Posse", "checklist": "posse"},
+    {"id": "responsabilidade_civil", "nome": "Responsabilidade civil", "checklist": "responsabilidade_civil"}
+   ],
+   "pecas": [
+    {
+     "id": "CIV_INICIAL",
+     "nome": "Petição inicial",
+     "por_materia": true,
+     "modelos_por_materia": {
+      "familia_sucessoes": [
+       {"arquivo": "CIV01_Acao_de_Alimentos_Guarda_e_Convivencia.docx", "palavras": ["alimentos", "pensao alimenticia", "guarda", "convivencia", "visita"]},
+       {"arquivo": "CIV02_Acao_Revisional_de_Alimentos.docx", "palavras": ["revisional", "revisao de alimentos", "reducao da pensao", "majoracao", "exoneracao"]},
+       {"arquivo": "CIV05_Reconhecimento_e_Dissolucao_de_Uniao_Estavel_Partilha.docx", "palavras": ["uniao estavel", "companheir", "dissolucao", "partilha"]},
+       {"arquivo": "CIV06_Divorcio_Consensual.docx", "palavras": ["divorcio", "casamento", "conjuge"]},
+       {"arquivo": "CIV07_Inventario_Judicial_Abertura.docx", "palavras": ["inventario", "obito", "herdeiro", "heranca", "espolio", "falecid"]}
+      ],
+      "contratos": [
+       {"arquivo": "CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx", "uso": "estrutura"}
+      ],
+      "consumidor": [
+       {"arquivo": "CONS01_Declaratoria_Inexistencia_Debito_Descontos_Indevidos_Repeticao_em_Dobro.docx", "palavras": ["desconto", "consignado", "rmc", "rcc", "tarifa", "seguro nao contratado", "emprestimo", "repeticao"]},
+       {"arquivo": "CONS02_Inexigibilidade_de_Debito_Negativacao_Indevida_Dano_Moral.docx", "palavras": ["negativa", "serasa", "spc", "boa vista", "protesto", "cadastro de inadimplentes", "divida inexistente"]},
+       {"arquivo": "CONS03_Vicio_do_Produto_Restituicao_Troca_ou_Abatimento.docx", "palavras": ["vicio", "defeito", "produto", "conserto", "assistencia tecnica", "troca", "garantia"]}
+      ],
+      "posse": [
+       {"arquivo": "CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx", "uso": "estrutura"}
+      ],
+      "responsabilidade_civil": [
+       {"arquivo": "CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx", "palavras": ["indeniza", "dano moral", "dano material", "acidente", "ofensa"]}
+      ]
+     },
+     "instrucoes_por_materia": {
+      "contratos": ["Sem modelo próprio para ações contratuais: usar a estrutura da inicial cível do escritório. Identificar a ação cabível (cobrança, rescisão/resolução contratual com restituição, revisão, obrigação de fazer, execução de título extrajudicial quando houver título) e fundamentar no contrato (cláusula por cláusula, DOC) e no Código Civil.",
+                    "Juntar e citar o contrato e a prova do inadimplemento (notificação, comprovantes); se houver título executivo, avaliar execução em vez de conhecimento [CONFERIR]."],
+      "posse": ["Sem modelo próprio para possessórias: usar a estrutura da inicial cível do escritório. Ação de reintegração (esbulho), manutenção (turbação) ou interdito proibitório (ameaça), arts. 554 a 568 do CPC e arts. 1.196 e 1.210 do Código Civil.",
+                "Provar, nos termos do art. 561 do CPC: a posse, o esbulho/turbação, a data (força nova = menos de ano e dia, com pedido liminar do art. 562) e a perda ou continuação da posse. Pedir liminar quando for posse nova."]
+     }
+    },
+    {
+     "id": "CIV_CONTESTACAO",
+     "nome": "Contestação",
+     "por_materia": true,
+     "modelos": [{"arquivo": "CIV09_Contestacao_Civel.docx"}]
+    },
+    {
+     "id": "CIV_REPLICA",
+     "nome": "Réplica",
+     "por_materia": true,
+     "modelos": [{"arquivo": "CIV10_Replica_Impugnacao_a_Contestacao.docx"}]
+    },
+    {
+     "id": "CIV_APELACAO",
+     "nome": "Apelação",
+     "por_materia": true,
+     "modelos": [{"arquivo": "CIV15_Apelacao_Civel.docx"}]
+    },
+    {
+     "id": "CIV_CONTRARRAZOES",
+     "nome": "Contrarrazões de apelação",
+     "por_materia": true,
+     "modelos": [{"arquivo": "CIV15_Apelacao_Civel.docx"}],
+     "instrucoes": ["Sem modelo próprio de contrarrazões: usar a estrutura da apelação do escritório invertida (petição de juntada ao juízo de origem + CONTRARRAZÕES DE APELAÇÃO dirigidas ao EGRÉGIO TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS; preliminares de não conhecimento, se houver; manutenção da sentença ponto a ponto; pedido de não provimento e majoração dos honorários, art. 85, § 11, do CPC). Prazo: 15 dias úteis (art. 1.010, § 1º, do CPC)."]
+    }
+   ]
+  }
+ },
+ "fase_processual_por_peca": "Para peças de processo em curso (réplica, quesitos, recursos, contrarrazões), o checklist é o 'fase_processual' da área, somado ao da variante/matéria quando houver."
+}

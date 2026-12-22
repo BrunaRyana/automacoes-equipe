@@ -1,0 +1,139 @@
+{
+  "versao": "2026-12-17",
+  "sobre": "Avisos sobre as teses, sem alterar o banco. efeito: superada (sai da consulta) ou alerta (aparece junto da tese). Lido por teses.py.",
+  "conferido_em": "2026-12-17",
+  "avisos": {
+    "CIV-030": {
+      "efeito": "alerta",
+      "aviso": "Gratuidade: a ADC 80 do STF (julgada em 03/09/2026) mudou o critério e declarou inconstitucional a Súmula 463, I, do TST; conferir no acórdão o alcance, o marco temporal e a exceção dos Juizados.",
+      "marca": "[A CONFIRMAR: conferir ADC 80 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6383356"
+      ]
+    },
+    "FAM-076": {
+      "efeito": "alerta",
+      "aviso": "Gratuidade: a ADC 80 do STF (julgada em 03/09/2026) mudou o critério e declarou inconstitucional a Súmula 463, I, do TST; conferir no acórdão o alcance, o marco temporal e a exceção dos Juizados.",
+      "marca": "[A CONFIRMAR: conferir ADC 80 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6383356"
+      ]
+    },
+    "PREV-011": {
+      "efeito": "alerta",
+      "aviso": "Gratuidade: a ADC 80 do STF (julgada em 03/09/2026) mudou o critério e declarou inconstitucional a Súmula 463, I, do TST; conferir no acórdão o alcance, o marco temporal e a exceção dos Juizados.",
+      "marca": "[A CONFIRMAR: conferir ADC 80 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6383356"
+      ]
+    },
+    "PREV-041": {
+      "efeito": "superada",
+      "aviso": "Superada por fato novo: no Tema 1.300 (RE 1.469.150, julgado em 18/12/2025, trânsito em 18/04/2026), o STF declarou constitucional o cálculo do artigo 26, § 2º, III, da EC 103/2019.",
+      "marca": "",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6792062",
+        "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1300"
+      ]
+    },
+    "PREV-046": {
+      "efeito": "alerta",
+      "aviso": "O Tema 274 da TNU não sustenta o trecho: trata de aposentadoria por invalidez e de doenças estigmatizantes que não o HIV; para BPC e HIV, conferir o Tema 70 e a Súmula 78 da TNU.",
+      "marca": "[A CONFIRMAR: Tema 274 da TNU não trata de BPC; conferir Tema 70 e Súmula 78 da TNU]",
+      "fontes": [
+        "https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-representativo-274",
+        "https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-representativo-70"
+      ]
+    },
+    "PREV-050": {
+      "efeito": "alerta",
+      "aviso": "O Tema 187 da TNU não sustenta o trecho como escrito: ele só dispensa nova prova da miserabilidade (renda) quando o INSS negou o BPC pela deficiência, salvo impugnação específica do INSS ou mais de 2 anos do indeferimento; não dispensa a prova do requisito médico.",
+      "marca": "[A CONFIRMAR: Tema 187 da TNU trata só da renda no BPC]",
+      "fontes": [
+        "https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-representativo-187"
+      ]
+    },
+    "PREV-063": {
+      "efeito": "alerta",
+      "aviso": "O Tema 301 da TNU não sustenta o trecho como escrito: ele fixa que passar de 120 dias de atividade remunerada no ano civil descaracteriza o segurado especial, e que o retorno comprovado ao trabalho rural restabelece a condição.",
+      "marca": "[A CONFIRMAR: teor do Tema 301 da TNU e contagem dos 120 dias por ano civil]",
+      "fontes": [
+        "https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-representativo-301"
+      ]
+    },
+    "PREV-067": {
+      "efeito": "alerta",
+      "aviso": "EPI: falta na tese o Tema 1.090 do STJ, pelo qual a anotação de EPI eficaz no PPP afasta, em princípio, o tempo especial, e cabe ao autor provar a ineficácia; conferir a tese e as exceções.",
+      "marca": "[A CONFIRMAR: conferir Tema 1.090 do STJ]",
+      "fontes": [
+        "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1090&cod_tema_final=1090"
+      ]
+    },
+    "PREV-069": {
+      "efeito": "alerta",
+      "aviso": "Idade mínima da aposentadoria especial: a ADI 6.309 do STF foi julgada procedente em parte em 03/06/2026 (artigo 19, § 1º, I, da EC 103/2019), com embargos de declaração em pauta virtual de 18/12/2026 a 05/02/2027; conferir o resultado e eventual modulação.",
+      "marca": "[A CONFIRMAR: conferir ADI 6.309 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5848987"
+      ]
+    },
+    "PREV-087": {
+      "efeito": "alerta",
+      "aviso": "Baixa renda no auxílio-reclusão: o Tema 1.162 do STJ não admite flexibilizar o limite a partir da MP 871/2019, com modulação para prisões desde 27/11/2024; conferir a data da prisão e o recurso extraordinário pendente.",
+      "marca": "[A CONFIRMAR: conferir Tema 1.162 do STJ e a data da prisão]",
+      "fontes": [
+        "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1162&cod_tema_final=1162"
+      ]
+    },
+    "TRAB-014": {
+      "efeito": "alerta",
+      "aviso": "Jornada do cooperado: as 44 horas semanais vêm do artigo 7º, II, da Lei 12.690/2012 (cooperativas de trabalho), e não da regra geral; conferir se a EC 141/2026, que reduziu o limite constitucional, alcança esse pedido e em que período.",
+      "marca": "[A CONFIRMAR: 44 horas da Lei 12.690/2012 diante da EC 141/2026]",
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12690.htm",
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+      ]
+    },
+    "TRAB-020": {
+      "efeito": "alerta",
+      "aviso": "Jornada: a EC 141/2026 reduziu o limite de 44 horas semanais (42 horas dois meses após 16/10/2026; 40 horas um ano depois); conferir o limite e o divisor conforme o período dos fatos.",
+      "marca": "[A CONFIRMAR: divisor e jornada conforme o período, EC 141/2026]",
+      "fontes": [
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+      ]
+    },
+    "TRAB-021": {
+      "efeito": "alerta",
+      "aviso": "Precedente com número errado: a presunção da jornada do doméstico sem registro é o Tema 122 do TST, e não o 121 (auxílio-alimentação); há recurso extraordinário pendente. Jornada: a EC 141/2026 reduziu o limite de 44 horas semanais (42 horas dois meses após 16/10/2026; 40 horas um ano depois); conferir o limite e o divisor conforme o período dos fatos.",
+      "marca": "[A CONFIRMAR: Tema 122 do TST] e [A CONFIRMAR: divisor e jornada conforme o período, EC 141/2026]",
+      "fontes": [
+        "https://www.tst.jus.br/nugep-sp/recursos-repetitivos/precedentes-vinculantes",
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+      ]
+    },
+    "TRAB-055": {
+      "efeito": "alerta",
+      "aviso": "Gratuidade: a ADC 80 do STF (julgada em 03/09/2026) mudou o critério e declarou inconstitucional a Súmula 463, I, do TST; conferir no acórdão o alcance, o marco temporal e a exceção dos Juizados.",
+      "marca": "[A CONFIRMAR: conferir ADC 80 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6383356"
+      ]
+    },
+    "TRAB-062": {
+      "efeito": "alerta",
+      "aviso": "Competência: o Tema 215 do TST exige fundamentação concreta das circunstâncias do caso; a hipossuficiência econômica presumida não basta.",
+      "marca": "[A CONFIRMAR: circunstâncias concretas exigidas pelo Tema 215 do TST]",
+      "fontes": [
+        "https://www.tst.jus.br/nugep-sp/recursos-repetitivos/precedentes-vinculantes"
+      ]
+    },
+    "TRAB-072": {
+      "efeito": "alerta",
+      "aviso": "Gratuidade: a ADC 80 do STF (julgada em 03/09/2026) mudou o critério e declarou inconstitucional a Súmula 463, I, do TST; conferir no acórdão o alcance, o marco temporal e a exceção dos Juizados.",
+      "marca": "[A CONFIRMAR: conferir ADC 80 do STF]",
+      "fontes": [
+        "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6383356"
+      ]
+    }
+  }
+}
